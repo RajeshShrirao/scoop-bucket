@@ -1,12 +1,12 @@
 {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RajeshShrirao/Specwatch/releases/download/v0.1.0/specwatch_Windows_x86_64.zip",
+            "url": "https://github.com/RajeshShrirao/Specwatch/releases/download/v0.2.0/specwatch_Windows_x86_64.zip",
             "bin": [
                 "specwatch.exe"
             ],
-            "hash": "2e5fafae6b2fece7d51aef13692fc8aaa460d09a02409b4db222cb434bd1282c"
+            "hash": "3758a4936260c01a8732f8978481078b2efb62a249cf3818184d705e98279eac"
         }
     },
     "homepage": "https://github.com/RajeshShrirao/Specwatch",
